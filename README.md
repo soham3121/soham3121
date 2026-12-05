@@ -1,5 +1,13 @@
 <div align="center">
 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:6366F1&height=200&section=header&text=Soham&fontSize=65&fontColor=ffffff&fontAlignY=40&desc=Powered%20by%20Coffee,%20Creativity%20and%20Chaos&descSize=16&descColor=ffffff&descAlignY=65"
+    width="100%"
+    alt="Soham GitHub Banner"
+  />
+</p>
+
 # Hi 👋, I'm Soham
 
 ### 🎓 An Aspiring Software Engineer and AI Enthusiast
@@ -124,7 +132,7 @@ public class Soham {
 <div align="center">
 
 ### ✍️ Random Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Chill" alt="Dev Quote" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20there's%20a%20way,%20there's%20a%20code." alt="Dev Quote" />
 
 <br/>
 
