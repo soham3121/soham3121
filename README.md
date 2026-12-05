@@ -80,8 +80,8 @@ public class Soham {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=soham3121&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soham3121&theme=tokyonight" alt="Stats" />
+  <img height="185" src="https://github-readme-streak-stats.herokuapp.com/?user=soham3121&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soham3121&theme=tokyonight" alt="Stats" />
 </div>
 
 <br/>
@@ -90,17 +90,23 @@ public class Soham {
   <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=soham3121&theme=tokyonight" alt="Top Languages" />
 </div>
 
-
 <br/>
 
+---
+
 <div align="center">
-
-### 📈 Profile Summary Cards
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soham3121&theme=tokyonight" width="100%" alt="Profile Details" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soham3121/soham3121/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/soham3121/soham3121/output/snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/soham3121/soham3121/output/snake.svg" />
+</picture>
 </div>
 
+---
+
+## 📈 Profile Summary Cards
 <div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soham3121&theme=tokyonight" width="97%" alt="Profile Details" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soham3121&theme=tokyonight" alt="Stats" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=soham3121&theme=tokyonight&utcOffset=1" alt="Productive Time" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=soham3121&theme=tokyonight" alt="Repos per Language" />
