@@ -18,7 +18,7 @@
 ## 🧠 About Me
 
 ```java
-public class Aniket {
+public class Soham {
     String name      = "Soham";
     String role      = "Btech Computer Science @ BPPIMT";
     String location  = "Kolkata, India";
@@ -29,7 +29,7 @@ public class Aniket {
         "Agentic AI"
     };
 
-    String factAboutMyself() { return "I know I can do it."; }
+    String factAboutMyself() { return "I KNOW I CAN DO IT."; }
 }
 ```
 
@@ -62,20 +62,6 @@ public class Aniket {
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
-
----
-
-## ⚡ Activity Pulse
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEV-AB-03&theme=react-dark&hide_border=true&area=true&area_color=A855F7&color=FFFFFF&line=A855F7&point=FFFFFF&radius=8" alt="Activity Graph" width="100%" />
-</div>
-
-<br/>
-
-| 🏆 Total Stars | 📦 Public Repos | 🔥 Current Streak |
-|:---:|:---:|:---:|:---:|
-| ![Stars](https://img.shields.io/github/stars/DEV-AB-03?label=Stars&style=for-the-badge&color=A855F7&logo=github) | ![Repos](https://img.shields.io/badge/Repos-15+-A855F7?style=for-the-badge&logo=github) | ![Streak](https://img.shields.io/badge/Streak-active-A855F7?style=for-the-badge&logo=github) |
 
 ---
 
